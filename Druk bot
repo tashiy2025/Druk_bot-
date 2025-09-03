@@ -1,0 +1,15 @@
+def simple_bot():
+    print("Hello! I'm a simple bot. Type 'bye' to exit.")
+    while True:
+        user_input = input("You: ").lower()
+        if user_input == 'bye':
+            print("Bot: Goodbye!")
+            break
+        elif 'hello' in user_input:
+            print("Bot: Hello there!")
+        elif 'how are you' in user_input:
+            print("Bot: I'm just a bot, but I'm doing fine!")
+        else:
+            print("Bot: I didn't understand that.")
+
+simple_bot()
